@@ -160,6 +160,47 @@
     <link rel="stylesheet"
           href="style.css">
 
+
+    <!-- Keep the expanded homepage menu comfortable on smaller screens. -->
+    <style>
+        @media (min-width: 1201px) {
+            .site-header .nav-container { gap: 20px; }
+            .site-header .brand { flex-shrink: 0; }
+            .site-header .main-nav { gap: 20px; }
+            .site-header .main-nav > a { white-space: nowrap; }
+        }
+        @media (min-width: 761px) and (max-width: 1200px) {
+            .site-header .mobile-menu-btn { display: block; }
+            .site-header .main-nav {
+                position: absolute;
+                top: 84px;
+                left: 0;
+                width: 100%;
+                padding: 25px 4% 30px;
+                display: none;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0;
+                background: #07111f;
+                border-top: 1px solid rgba(255,255,255,.08);
+                box-shadow: 0 20px 30px rgba(0,0,0,.25);
+            }
+            .site-header .main-nav.active { display: flex; }
+            .site-header .main-nav > a { padding: 13px 5px; }
+            .site-header .main-nav .nav-shop-btn {
+                margin-top: 10px;
+                text-align: center;
+            }
+        }
+        @media (max-width: 1200px) {
+            .site-header .main-nav {
+                max-height: calc(100vh - 84px);
+                max-height: calc(100dvh - 84px);
+                overflow-y: auto;
+            }
+        }
+    </style>
+
 </head>
 
 
@@ -232,6 +273,14 @@
 
             <a href="#about">
                 About
+            </a>
+
+            <a href="/atlanta-estate-sale-intel">
+                Estate Intel
+            </a>
+
+            <a href="/playbook">
+                Playbook
             </a>
 
             <a href="https://www.ebay.com/str/bellabuffal16"
@@ -1331,6 +1380,10 @@
             <a href="index.html#about">About Us</a>
 
             <a href="index.html#distribution">Wholesale &amp; Distribution</a>
+
+            <a href="/atlanta-estate-sale-intel">Estate Intel</a>
+
+            <a href="/playbook">Playbook</a>
 
             <a href="pokemon-card-vending-machine-acworth-ga.html">
                 Acworth TCG Machine
