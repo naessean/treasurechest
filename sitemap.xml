@@ -10,4 +10,16 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+  <url>
+    <loc>https://www.whatsinthetreasurechest.com/playbook/</loc>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.whatsinthetreasurechest.com/links/</loc>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.whatsinthetreasurechest.com/atlanta-estate-sales/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
 </urlset>
